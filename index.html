@@ -1656,6 +1656,15 @@
         padding: 18px;
       }
     }
+
+    /* Mobile Safari: preserve the visual design but avoid expensive full-screen 3D rendering. */
+    @media (max-width: 700px), (hover: none) and (pointer: coarse) {
+      #bg-canvas { display: none !important; }
+      #fly3d-world { display: none !important; }
+      #editor-bg { display: none !important; }
+      .hero-photo { will-change: auto; }
+      .f3-card { display: none !important; }
+    }
   </style>
 </head>
 <body>
@@ -2514,9 +2523,11 @@
     (() => {
       /* ---------------- RED FLY-THROUGH SCROLL BACKGROUND ---------------- */
       const bgCanvas = document.getElementById('bg-canvas');
-      const bgGl = bgCanvas.getContext('webgl2', { alpha: false, antialias: false, depth: false, stencil: false, powerPreference: 'high-performance' });
+      const bgIsMobile = window.matchMedia('(max-width: 700px), (hover: none) and (pointer: coarse)').matches;
       const bgReduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      let bgScale = window.innerWidth < 700 ? 0.5 : 0.7;
+      // Do not create a WebGL context on phones: this avoids GPU/context pressure in iOS Safari.
+      const bgGl = bgIsMobile ? null : bgCanvas.getContext('webgl2', { alpha: false, antialias: false, depth: false, stencil: false, powerPreference: 'high-performance' });
+      let bgScale = 0.7;
       let bgTarget = 0, bgCurrent = 0, bgTime = 0, bgSlow = 0, bgLast = performance.now();
       let bgMX = 0, bgMY = 0, bgTX = 0, bgTY = 0;
       let bgU = null;
@@ -2714,7 +2725,7 @@
       bgResize();
       bgTarget = getScrollProgress();
       bgCurrent = bgTarget;
-      if (bgInit()) {
+      if (!bgIsMobile && bgInit()) {
         requestAnimationFrame(bgTick);
       } else {
         bgCanvas.style.background = 'radial-gradient(circle at 50% 38%, #8a0f16 0%, #2a0509 45%, #070204 100%)';
@@ -2871,24 +2882,26 @@
           edStrip.appendChild(row);
         });
       }
-      Promise.all((window.__CARS || []).map((src) => ({ src })).map((el) => new Promise((res) => {
-        const im = new Image();
-        im.onload = () => {
-          try {
-            const c = document.createElement('canvas');
-            c.width = 240;
-            c.height = Math.round((240 * im.naturalHeight) / im.naturalWidth);
-            const cx = c.getContext('2d'); cx.fillStyle = '#3a0508'; cx.fillRect(0, 0, c.width, c.height); cx.drawImage(im, 0, 0, c.width, c.height);
-            res(c.toDataURL('image/jpeg', 0.7));
-          } catch (e) { res(null); }
-        };
-        im.onerror = () => res(null);
-        im.src = el.src;
-      }))).then((a) => edBuild(a.filter(Boolean)));
+      if (!bgIsMobile) {
+        Promise.all((window.__CARS || []).map((src) => ({ src })).map((el) => new Promise((res) => {
+          const im = new Image();
+          im.onload = () => {
+            try {
+              const c = document.createElement('canvas');
+              c.width = 240;
+              c.height = Math.round((240 * im.naturalHeight) / im.naturalWidth);
+              const cx = c.getContext('2d'); cx.fillStyle = '#3a0508'; cx.fillRect(0, 0, c.width, c.height); cx.drawImage(im, 0, 0, c.width, c.height);
+              res(c.toDataURL('image/jpeg', 0.7));
+            } catch (e) { res(null); }
+          };
+          im.onerror = () => res(null);
+          im.src = el.src;
+        }))).then((a) => edBuild(a.filter(Boolean)));
+      }
 
       /* Cut-out cars standing on the road, projected with the same camera as the 3D road scene */
       const f3World = document.getElementById('fly3d-world');
-      const CAR_N = window.innerWidth < 700 ? 8 : 12, CAR_GAP = 28, CAR_L = CAR_N * CAR_GAP, CAR_W0 = 600;
+      const CAR_N = bgIsMobile ? 0 : 12, CAR_GAP = 28, CAR_L = Math.max(1, CAR_N) * CAR_GAP, CAR_W0 = 600;
       const CAR_WORLD = [7.8, 9.8, 10.2, 9.5, 9.5];
       const roadCars = [];
       (function carsBuild() {
@@ -2956,7 +2969,8 @@
         hudScene.textContent = SCENES[Math.min(SCENES.length - 1, Math.floor(bgCurrent * SCENES.length))];
         requestAnimationFrame(edTick);
       }
-      requestAnimationFrame(edTick);
+      if (!bgIsMobile) requestAnimationFrame(edTick);
+      else { heroPhoto.style.transform = 'none'; heroPhoto.style.willChange = 'auto'; }
 
       /* ---------------- CUBE-STYLE 3D SECTION TURN ---------------- */
       const cubeEls = [...document.querySelectorAll('.section-block, .footer-block')];
@@ -2978,7 +2992,7 @@
         }
         requestAnimationFrame(cubeTick);
       }
-      requestAnimationFrame(cubeTick);
+      if (!bgIsMobile) requestAnimationFrame(cubeTick);
 
       /* ---------------- CLICK-TO-POP-UP BOXES ---------------- */
       const BOX_SELECTOR = '.hero-intro, .hero-right, .triple-col:not(.quote-col), .quote-panel, .footer-card';
