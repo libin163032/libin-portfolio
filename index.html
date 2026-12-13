@@ -3,7 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>LIBIN SHAN M — Automotive Video Editor &amp; AI Video Creator</title>
+  <title>LIBIN SHAN M — Automotive Video Editor | Luxury &amp; Supercar Content | AI Video Specialist</title>
+  <meta name="claude:search" content="Cinematic portfolio of an automotive video editor and AI video specialist. A scroll-driven red road with supercars, a film-editing timeline and a camera viewfinder overlay, with project reels, experience, skills and contact details. Dark glass cards in black and red.">
+  <meta name="description" content="Libin Shan M — Automotive Video Editor, luxury and supercar content creator and AI video specialist. 4+ years editing experience. Available for automotive video editing opportunities in Dubai, UAE.">
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
@@ -70,12 +72,13 @@
       z-index: 1;
       pointer-events: none;
       background:
-        radial-gradient(circle at 48% 36%, rgba(6, 6, 9, 0.04) 0%, rgba(6, 6, 9, 0.34) 54%, rgba(6, 6, 9, 0.72) 100%),
-        linear-gradient(180deg, rgba(6, 6, 9, 0.32) 0%, rgba(6, 6, 9, 0.06) 28%, rgba(6, 6, 9, 0.22) 74%, rgba(6, 6, 9, 0.68) 100%);
+        radial-gradient(circle at 48% 36%, rgba(6, 6, 9, 0) 0%, rgba(6, 6, 9, 0.2) 54%, rgba(6, 6, 9, 0.55) 100%),
+        linear-gradient(180deg, rgba(6, 6, 9, 0.22) 0%, rgba(6, 6, 9, 0) 28%, rgba(6, 6, 9, 0.12) 74%, rgba(6, 6, 9, 0.5) 100%);
     }
 
     .page-shell {
       position: relative;
+      z-index: 2;
       background: transparent;
     }
 
@@ -89,7 +92,7 @@
     /* ---------------- HERO SECTION ---------------- */
     .hero {
       position: relative;
-      min-height: 52vh;
+      min-height: 64vh;
       display: flex;
       flex-direction: column;
       justify-content: flex-start;
@@ -165,15 +168,15 @@
     /* Giant AUTOMOTIVE + VIDEO EDITOR display backdrop */
     .mega-wordmark-wrap {
       position: absolute;
-      top: 52px;
-      left: 0;
-      right: 0;
-      width: 100%;
-      text-align: center;
+      top: 150px;
+      left: 40%;
+      right: 2%;
+      width: auto;
+      text-align: left;
       pointer-events: none;
       user-select: none;
       z-index: 2;
-      mix-blend-mode: multiply;
+      mix-blend-mode: normal;
     }
 
     .mega-wordmark-inner {
@@ -186,32 +189,34 @@
     .mega-wordmark {
       margin: 0;
       font-family: var(--font-mega);
-      font-size: clamp(4.6rem, 16vw, 14.5rem);
+      font-size: clamp(3.2rem, 9.2vw, 8.6rem);
       line-height: 0.85;
       letter-spacing: 0.015em;
       text-transform: uppercase;
-      color: rgba(214, 31, 38, 0.90);
-      -webkit-mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 1) 50%, rgba(0, 0, 0, 0.25) 100%);
-      mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 1) 50%, rgba(0, 0, 0, 0.25) 100%);
+      color: #ffffff;
+      text-shadow: 0 6px 40px rgba(0, 0, 0, 0.55);
+      -webkit-mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 1) 55%, rgba(0, 0, 0, 0.6) 100%);
+      mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 1) 55%, rgba(0, 0, 0, 0.6) 100%);
     }
 
     .mega-sub-wordmark {
       margin: 6px 0 0 4px;
       font-family: var(--font-mega);
-      font-size: clamp(1.8rem, 5.2vw, 4.7rem);
+      font-size: clamp(1.3rem, 3.3vw, 3rem);
       line-height: 0.9;
       letter-spacing: 0.04em;
       text-transform: uppercase;
-      color: rgba(214, 31, 38, 0.88);
-      -webkit-mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.95) 35%, rgba(0, 0, 0, 0.22) 100%);
-      mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.95) 35%, rgba(0, 0, 0, 0.22) 100%);
+      color: rgba(255, 255, 255, 0.96);
+      text-shadow: 0 4px 30px rgba(0, 0, 0, 0.5);
+      -webkit-mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 1) 50%, rgba(0, 0, 0, 0.65) 100%);
+      mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 1) 50%, rgba(0, 0, 0, 0.65) 100%);
     }
 
     .hero-grid {
       display: grid;
       grid-template-columns: minmax(290px, 390px) 1fr minmax(210px, 270px);
       align-items: end;
-      gap: 24px;
+      gap: 34px;
       position: relative;
       z-index: 3;
     }
@@ -384,7 +389,7 @@
     }
 
     .section-block {
-      padding: 38px 0;
+      padding: 58px 0;
       border-top: 1px solid rgba(255, 255, 255, 0.1);
       background: transparent;
     }
@@ -454,7 +459,7 @@
     .projects-grid {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
-      gap: 22px;
+      gap: 32px;
     }
 
     .project-card {
@@ -745,7 +750,7 @@
     .triple-grid {
       display: grid;
       grid-template-columns: 1.26fr 1fr 0.78fr;
-      gap: 22px;
+      gap: 32px;
       align-items: stretch;
     }
 
@@ -1023,7 +1028,7 @@
     .footer-grid {
       display: grid;
       grid-template-columns: 1.1fr 1fr 0.95fr;
-      gap: 24px;
+      gap: 32px;
       align-items: stretch;
     }
 
@@ -1334,6 +1339,82 @@
       transform: none;
     }
 
+    /* ---------------- 3D FLYING SHOT FRAMES ---------------- */
+    /* ---------------- CONTENT UPGRADE ---------------- */
+    .ach-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; }
+    .ach-card .exp-desc { margin-top: 8px; font-size: 12.4px; }
+    .skills-board { display: grid; grid-template-columns: repeat(2, 1fr); gap: 6px 44px; }
+    .exp-bullets { list-style: none; margin: 10px 0 0; padding: 0; }
+    .exp-bullets li { position: relative; padding-left: 15px; margin: 5px 0; font-size: 11.8px; line-height: 1.5; color: var(--text-secondary); }
+    .exp-bullets li::before { content: ""; position: absolute; left: 0; top: 0.68em; width: 7px; height: 1px; background: var(--crimson-bright); }
+    .exp-place { margin: 0 0 8px; font-size: 10.5px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--text-muted); }
+    .exp-item { margin-bottom: 18px; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 12px; margin: 20px 0 22px; }
+    .cta-row .view-all-btn { text-decoration: none; }
+    .hp-card .skills-grid { margin: 6px 0 18px; }
+    .hp-card .skill-pill { font-size: 10.5px; padding: 9px 16px; }
+    @media (max-width: 1040px) { .ach-grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 640px) { .ach-grid, .skills-board { grid-template-columns: 1fr; } .cta-row .view-all-btn { width: 100%; justify-content: center; } }
+    .ach-card .exp-company { padding-right: 30px; }
+    @media (max-width: 700px) { .brand-tag .sub { display: none; } }
+
+    /* ---------------- COLOUR THEME POLISH ---------------- */
+    .hero-role, .stat-num { background: linear-gradient(90deg, #ff3b3b 0%, #ff7a3c 55%, #ffc15a 100%); -webkit-background-clip: text; background-clip: text; color: transparent; -webkit-text-fill-color: transparent; }
+    .ed-row:nth-child(2) .ed-clip.v { background: linear-gradient(90deg, rgba(214, 20, 90, 0.9), rgba(110, 10, 60, 0.9)); }
+    .ed-row:nth-child(3) .ed-clip.v { background: linear-gradient(90deg, rgba(239, 35, 42, 0.9), rgba(120, 10, 16, 0.9)); }
+    .ed-row:nth-child(4) .ed-clip.v { background: linear-gradient(90deg, rgba(255, 130, 50, 0.9), rgba(150, 55, 20, 0.9)); }
+    .ed-row:nth-child(n+5) .ed-clip.a { background: linear-gradient(90deg, rgba(40, 200, 230, 0.5), rgba(20, 90, 120, 0.6)); }
+    .ed-label:nth-child(-n+3) { background: rgba(230, 40, 90, 0.42); }
+    .ed-label:nth-child(n+4) { background: rgba(40, 190, 220, 0.4); }
+    .section-block, .footer-block { will-change: transform; }
+
+    #fly3d { position: fixed; inset: 0; z-index: 1; pointer-events: none; overflow: hidden; }
+    #fly3d-world { position: absolute; left: 0; top: 0; width: 0; height: 0; }
+    .f3-card { position: absolute; left: 0; top: 0; width: 600px; opacity: 0; will-change: transform, opacity; }
+    .f3-car { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+    .f3-car { filter: blur(var(--b, 0px)) drop-shadow(-3px 0 0 rgba(60, 220, 255, 0.45)) drop-shadow(3px 0 0 rgba(255, 60, 110, 0.4)); }
+    .f3-refl { position: absolute; left: 0; top: 92%; width: 100%; height: 100%; opacity: 0.42; -webkit-mask-image: linear-gradient(to bottom, #000 0, transparent 52%); mask-image: linear-gradient(to bottom, #000 0, transparent 52%); }
+    .f3-refl img { width: 100%; height: 100%; display: block; transform: scaleY(-1); }
+    .f3-shadow { position: absolute; left: 4%; right: 4%; top: 91%; height: 9%; background: radial-gradient(ellipse at center, rgba(0, 0, 0, 0.8), transparent 70%); filter: blur(6px); }
+    .f3-glow { position: absolute; left: -6%; right: -6%; top: 84%; height: 22%; background: radial-gradient(ellipse at center, rgba(255, 45, 55, 0.55), transparent 70%); filter: blur(10px); }
+
+    /* ---------------- HERO PHOTO + EDITOR TIMELINE + CAMERA HUD ---------------- */
+    .hero-photo { position: fixed; left: 0; bottom: 0; height: min(100vh, 1100px); aspect-ratio: 1123 / 1400; z-index: 1; pointer-events: none; transform-origin: 0% 60%; mix-blend-mode: lighten; will-change: opacity, transform;
+      -webkit-mask-image: linear-gradient(to right, #000 0, #000 55%, transparent 100%), linear-gradient(to bottom, #000 0, #000 64%, transparent 100%);
+      -webkit-mask-composite: source-in; mask-image: linear-gradient(to right, #000 0, #000 55%, transparent 100%), linear-gradient(to bottom, #000 0, #000 64%, transparent 100%); mask-composite: intersect; }
+    @media (max-width: 700px) { .hero-photo { height: 60vh; top: 64px; bottom: auto; left: 50%; margin-left: -240px; mix-blend-mode: normal; } }
+    .hero-photo img { width: 100%; height: 100%; object-fit: cover; display: block; filter: saturate(1.05) contrast(1.05); }
+    #editor-bg { position: fixed; left: 0; right: 0; top: 55vh; height: 41vh; z-index: 1; pointer-events: none; opacity: 0; visibility: hidden; }
+    .ed-labels { position: absolute; left: 0; top: 5vh; width: 54px; }
+    .ed-label { height: 6vh; display: flex; align-items: center; justify-content: center; font: 700 11px var(--font-sans); letter-spacing: 0.1em; color: #fff; background: rgba(214, 31, 38, 0.38); border-bottom: 1px solid rgba(255, 255, 255, 0.12); }
+    .ed-lanes { position: absolute; left: 54px; right: 0; top: 0; bottom: 0; overflow: hidden; }
+    .ed-strip { position: absolute; left: 0; top: 0; width: 4600px; height: 100%; will-change: transform; }
+    .ed-ruler { position: absolute; left: 0; top: 0; width: 100%; height: 5vh; border-bottom: 1px solid rgba(255, 255, 255, 0.28); background: repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.5) 0 1px, transparent 1px 25px) bottom / 100% 30% no-repeat; }
+    .ed-tick { position: absolute; top: 3px; transform: translateX(4px); font: 600 10px var(--font-sans); color: rgba(255, 255, 255, 0.9); }
+    .ed-row { position: absolute; left: 0; width: 100%; height: 6vh; border-bottom: 1px solid rgba(255, 255, 255, 0.1); background: rgba(0, 0, 0, 0.3); }
+    .ed-clip { position: absolute; top: 4px; bottom: 4px; border-radius: 5px; overflow: hidden; border: 1px solid rgba(255, 255, 255, 0.3); color: #fff; font: 600 10px var(--font-sans); letter-spacing: 0.04em; white-space: nowrap; }
+    .ed-clip.v { background: linear-gradient(90deg, rgba(239, 35, 42, 0.85), rgba(120, 10, 16, 0.85)); }
+    .ed-clip.a { background: linear-gradient(90deg, rgba(214, 31, 38, 0.4), rgba(90, 8, 12, 0.5)); }
+    .ed-clip img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0.55; }
+    .ed-clip span { position: relative; z-index: 1; display: block; padding: 3px 7px; text-shadow: 0 1px 4px rgba(0, 0, 0, 0.7); }
+    .ed-clip svg { position: absolute; left: 0; bottom: 0; width: 100%; height: 70%; }
+    .ed-playhead { position: absolute; top: -2vh; bottom: -2vh; left: 62%; width: 2px; background: #ff2d34; box-shadow: 0 0 14px 2px rgba(255, 45, 52, 0.8); }
+    .ed-playhead::before { content: ""; position: absolute; top: 0; left: -7px; border: 8px solid transparent; border-top: 12px solid #ff2d34; border-bottom: 0; }
+    .ed-tc { position: absolute; top: -24px; left: -38px; padding: 2px 8px; border-radius: 4px; background: #ff2d34; color: #fff; font: 700 11px var(--font-sans); letter-spacing: 0.06em; white-space: nowrap; }
+    #cam-hud { position: fixed; inset: 0; z-index: 1; pointer-events: none; color: #fff; font: 700 11px var(--font-sans); letter-spacing: 0.14em; text-transform: uppercase; text-shadow: 0 1px 6px rgba(0, 0, 0, 0.7); }
+    #cam-hud .b { position: absolute; width: 30px; height: 30px; border: 2px solid rgba(255, 255, 255, 0.55); }
+    #cam-hud .tl { top: 14px; left: 14px; border-right: 0; border-bottom: 0; }
+    #cam-hud .tr { top: 14px; right: 14px; border-left: 0; border-bottom: 0; }
+    #cam-hud .bl { bottom: 14px; left: 14px; border-right: 0; border-top: 0; }
+    #cam-hud .br { bottom: 14px; right: 14px; border-left: 0; border-top: 0; }
+    .hud-bl { position: absolute; left: 58px; bottom: 18px; display: flex; align-items: center; gap: 8px; }
+    .hud-br { position: absolute; right: 58px; bottom: 18px; }
+    .hud-bc { position: absolute; left: 50%; bottom: 18px; transform: translateX(-50%); opacity: 0.8; }
+    .rec { width: 10px; height: 10px; border-radius: 50%; background: #ff2d34; animation: recBlink 1.1s steps(2, start) infinite; }
+    @keyframes recBlink { 50% { opacity: 0.15; } }
+    @media (prefers-reduced-motion: reduce) { .rec { animation: none; } }
+    @media (max-width: 700px) { .hud-bc, .hud-br { display: none; } #cam-hud { font-size: 10px; } }
+
     /* ---------------- REAL PHOTO THUMBNAILS ---------------- */
     .tn-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 0; display: block; }
     .showreel-art .thumb-meta, .showreel-art .thumb-center { position: relative; z-index: 4; }
@@ -1370,6 +1451,7 @@
     /* ---------------- SMOOTH UI SCROLL REVEAL ---------------- */
     .reveal-frame {
       opacity: 0;
+      transform-origin: 0% 50%;
     }
 
     .reveal-frame.is-visible {
@@ -1380,11 +1462,11 @@
     @keyframes boxPop {
       from {
         opacity: 0;
-        transform: translateY(80px) scale(0.8);
+        transform: perspective(1400px) translate3d(-170px, 40px, -220px) rotateY(-34deg) scale(0.88);
       }
       to {
         opacity: 1;
-        transform: translateY(0) scale(1);
+        transform: perspective(1400px) translate3d(0, 0, 0) rotateY(0deg) scale(1);
       }
     }
 
@@ -1558,7 +1640,13 @@
       }
 
       .mega-wordmark-wrap {
-        top: 66px;
+        top: 56vh;
+        left: 18px;
+        right: 18px;
+      }
+
+      .hero {
+        min-height: 88vh;
       }
 
       .triple-col,
@@ -1573,6 +1661,19 @@
 <body>
   <!-- 4K WebGL2 Scroll Animation Background -->
   <canvas id="bg-canvas"></canvas>
+  <div id="fly3d" aria-hidden="true"><div id="fly3d-world"></div></div>
+  <div class="hero-photo" id="hero-photo" aria-hidden="true"><img src="images/hero-portrait.jpg" alt="" /></div>
+  <div id="editor-bg" aria-hidden="true">
+    <div class="ed-labels" id="ed-labels"></div>
+    <div class="ed-lanes"><div class="ed-strip" id="ed-strip"><div class="ed-ruler" id="ed-ruler"></div></div></div>
+    <div class="ed-playhead"><span class="ed-tc" id="ed-tc">00:00:00:00</span></div>
+  </div>
+  <div id="cam-hud" aria-hidden="true">
+    <i class="b tl"></i><i class="b tr"></i><i class="b bl"></i><i class="b br"></i>
+    <div class="hud-bl"><span class="rec"></span>REC <b id="hud-tc">00:00:00:00</b></div>
+    <div class="hud-bc" id="hud-scene">SCENE 01 · SUPERCAR TRACKING SHOT</div>
+    <div class="hud-br">4K · 24 FPS · ISO 800 · 1/48 · f/2.8</div>
+  </div>
   <div class="bg-atmosphere"></div>
 
   <div class="page-shell">
@@ -1582,10 +1683,10 @@
         <div class="topbar">
           <div class="brand-tag">
             <span class="red">AUTOMOTIVE VIDEO EDITOR</span>
-            <span class="sub">AI VIDEO CREATOR</span>
+            <span class="sub">LUXURY &amp; SUPERCAR CONTENT · AI VIDEO SPECIALIST</span>
           </div>
           <a href="#contact" class="availability-top">
-            <span>AVAILABLE FOR FREELANCE</span>
+            <span>AVAILABLE FOR OPPORTUNITIES</span>
             <span class="spark">✦</span>
           </a>
         </div>
@@ -1607,16 +1708,16 @@
             <div class="hero-intro">
               <p class="script-hello">Hello, I'm</p>
               <h2 class="hero-name">LIBIN<br />SHAN M</h2>
-              <p class="hero-role">AUTOMOTIVE VIDEO EDITOR &amp;<br />AI VIDEO CREATOR</p>
+              <p class="hero-role">AUTOMOTIVE VIDEO EDITOR<br />LUXURY &amp; SUPERCAR CONTENT<br />AI VIDEO SPECIALIST</p>
               <div class="hero-bio">
                 <p>
-                  I'm a passionate video editor specializing in automotive content, cinematic storytelling, and engaging visual experiences.
+                  Automotive Video Editor and AI Visual Creator with 4+ years of freelance video editing experience and professional automotive content production experience. I specialize in cinematic automotive editing, premium vehicle showcases, restoration and modification videos, promotional advertisements, social media reels, motion graphics, sound design and professional color grading.
                 </p>
                 <p>
-                  With 4 years of freelance experience and professional experience working with digital marketing and automotive brands, I transform ordinary footage into powerful visual stories.
+                  At Onroad Bodyshop, one of India's largest automotive bodyshops, I created automotive content featuring premium and luxury vehicles, including vehicles associated with prominent Malayalam film personalities and business figures. I also create AI-powered commercial videos for international clients, including a Dubai-based brand.
                 </p>
                 <p>
-                  From high-impact automotive reels and promotional videos to AI-generated visuals and cinematic advertisements, I combine creativity, technical skills, and modern editing technologies to create content that captures attention and delivers results.
+                  My goal is to work with luxury automotive brands, exotic car dealerships and supercar showrooms in Dubai.
                 </p>
               </div>
               <div class="worldwide-badge">
@@ -1624,7 +1725,7 @@
                   <circle cx="12" cy="12" r="10" />
                   <path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
                 </svg>
-                <span>AVAILABLE WORLDWIDE</span>
+                <span>BASED IN DUBAI, UAE</span>
               </div>
             </div>
 
@@ -1633,21 +1734,25 @@
             <div class="hero-right">
               <div class="tagline-box">
                 <div class="tagline-orb">✦</div>
-                <p>Turning automotive ideas into powerful visual experiences through editing, creativity, and AI technology.</p>
+                <p>Available for automotive video editing opportunities. Cinematic luxury and supercar content, powered by editing craft and AI.</p>
               </div>
 
               <div class="stats-stack">
                 <div class="stat-row">
                   <span class="stat-num">4+ YEARS</span>
-                  <span class="stat-label">FREELANCE<br />EXPERIENCE</span>
+                  <span class="stat-label">EDITING<br />EXPERIENCE</span>
+                </div>
+                <div class="stat-row">
+                  <span class="stat-num">1+ YEAR</span>
+                  <span class="stat-label">AUTOMOTIVE<br />INDUSTRY</span>
                 </div>
                 <div class="stat-row">
                   <span class="stat-num">MILLIONS</span>
-                  <span class="stat-label">VIDEO VIEWS<br />ACHIEVED</span>
+                  <span class="stat-label">ORGANIC VIEWS<br />ACHIEVED</span>
                 </div>
                 <div class="stat-row">
-                  <span class="stat-num">MULTIPLE</span>
-                  <span class="stat-label">BRAND<br />COLLABORATIONS</span>
+                  <span class="stat-num">DUBAI, UAE</span>
+                  <span class="stat-label">BASED<br />IN</span>
                 </div>
               </div>
             </div>
@@ -1662,7 +1767,7 @@
             <div>
               <h3 class="section-title">SELECTED PROJECTS</h3>
               <p class="section-subtitle">
-                A collection of creative work, automotive visuals, brand collaborations, and cinematic video productions.
+                Cinematic automotive edits, AI-powered video production and brand content. Tap any project to watch it on Instagram.
               </p>
             </div>
             <a class="view-all-btn" id="view-all-projects-btn" href="https://www.instagram.com/liiiibin/" target="_blank" rel="noopener noreferrer">
@@ -1671,6 +1776,15 @@
                 <path d="M1 5h15M12 1l4 4-4 4" />
               </svg>
             </a>
+          </div>
+
+          <div class="skills-grid" aria-label="Work categories" style="margin-bottom: 30px;">
+            <span class="skill-pill">AUTOMOTIVE CINEMATIC EDITING</span>
+            <span class="skill-pill">CAR RESTORATION &amp; MODIFICATION</span>
+            <span class="skill-pill">LUXURY VEHICLE CONTENT</span>
+            <span class="skill-pill">AUTOMOTIVE COMMERCIALS</span>
+            <span class="skill-pill">AI VIDEO PRODUCTION</span>
+            <span class="skill-pill">BRAND ADVERTISEMENTS</span>
           </div>
 
           <div class="projects-grid">
@@ -1701,9 +1815,9 @@
                   <span class="proj-index">01</span>
                   <div>
                     <h4 class="proj-name">SHOWREEL</h4>
-                    <p class="proj-cat">BEST OF MY WORK</p>
+                    <p class="proj-cat">SHOWREEL · AUTOMOTIVE CINEMATIC EDITING</p>
                     <p class="proj-desc">
-                      A quick look at my automotive edits, brand promotions, and AI video work. Tap to watch the full showreel on Instagram.
+                      My showreel: cinematic automotive edits, brand promotions and AI-powered video work in one reel. Tap to watch on Instagram.
                     </p>
                   </div>
                 </div>
@@ -1738,8 +1852,8 @@
                   <span class="proj-index">02</span>
                   <div>
                     <h4 class="proj-name">CAR CINEMATIC DOCUMENTARY</h4>
-                    <p class="proj-cat">CINEMATIC DOCUMENTARY</p>
-                    <p class="proj-desc">A car documentary-style cinematic video, edited in my own storytelling style. Tap to watch on Instagram.</p>
+                    <p class="proj-cat">AUTOMOTIVE CINEMATIC EDITING</p>
+                    <p class="proj-desc">A cinematic car documentary edited in my own storytelling style, with dynamic cuts, sound design and colour grading. Tap to watch on Instagram.</p>
                   </div>
                 </div>
                 <svg class="proj-arrow" width="18" height="10" viewBox="0 0 18 10" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M1 5h15M12 1l4 4-4 4" /></svg>
@@ -1772,7 +1886,7 @@
                   <div>
                     <h4 class="proj-name">AI VIDEO 01</h4>
                     <p class="proj-cat">AI VIDEO PRODUCTION</p>
-                    <p class="proj-desc">An AI-generated video created with AI video tools. Tap to watch on Instagram.</p>
+                    <p class="proj-desc">An AI-generated automotive visual created with AI video tools and finished in post-production. Tap to watch on Instagram.</p>
                   </div>
                 </div>
                 <svg class="proj-arrow" width="18" height="10" viewBox="0 0 18 10" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M1 5h15M12 1l4 4-4 4" /></svg>
@@ -1805,7 +1919,7 @@
                   <div>
                     <h4 class="proj-name">AI VIDEO 02</h4>
                     <p class="proj-cat">AI VIDEO PRODUCTION</p>
-                    <p class="proj-desc">Another AI-generated video, built with AI video tools. Tap to watch on Instagram.</p>
+                    <p class="proj-desc">Another AI-powered video that combines generated visuals with traditional editing. Tap to watch on Instagram.</p>
                   </div>
                 </div>
                 <svg class="proj-arrow" width="18" height="10" viewBox="0 0 18 10" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M1 5h15M12 1l4 4-4 4" /></svg>
@@ -1837,8 +1951,8 @@
                   <span class="proj-index">05</span>
                   <div>
                     <h4 class="proj-name">CINEMATIC CAR EDIT</h4>
-                    <p class="proj-cat">AUTOMOTIVE VIDEO EDITING</p>
-                    <p class="proj-desc">A cinematic car edit focused on dynamic cuts and mood. Tap to watch on Instagram.</p>
+                    <p class="proj-cat">AUTOMOTIVE CINEMATIC EDITING</p>
+                    <p class="proj-desc">A cinematic car edit focused on dynamic cuts, speed ramps and mood. Tap to watch on Instagram.</p>
                   </div>
                 </div>
                 <svg class="proj-arrow" width="18" height="10" viewBox="0 0 18 10" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M1 5h15M12 1l4 4-4 4" /></svg>
@@ -1870,8 +1984,8 @@
                   <span class="proj-index">06</span>
                   <div>
                     <h4 class="proj-name">CINEMATIC CAR TRAILER</h4>
-                    <p class="proj-cat">TRAILER EDIT</p>
-                    <p class="proj-desc">A cinematic car trailer edit. Tap to watch on Instagram.</p>
+                    <p class="proj-cat">AUTOMOTIVE CINEMATIC EDITING · TRAILER</p>
+                    <p class="proj-desc">A cinematic car trailer edited for impact, with strong transitions and sound. Tap to watch on Instagram.</p>
                   </div>
                 </div>
                 <svg class="proj-arrow" width="18" height="10" viewBox="0 0 18 10" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M1 5h15M12 1l4 4-4 4" /></svg>
@@ -1903,8 +2017,8 @@
                   <span class="proj-index">07</span>
                   <div>
                     <h4 class="proj-name">CINEMATIC CAR EDIT 02</h4>
-                    <p class="proj-cat">AUTOMOTIVE VIDEO EDITING</p>
-                    <p class="proj-desc">Another cinematic car edit. Tap to watch on Instagram.</p>
+                    <p class="proj-cat">AUTOMOTIVE CINEMATIC EDITING</p>
+                    <p class="proj-desc">Another cinematic car edit with premium pacing and colour treatment. Tap to watch on Instagram.</p>
                   </div>
                 </div>
                 <svg class="proj-arrow" width="18" height="10" viewBox="0 0 18 10" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M1 5h15M12 1l4 4-4 4" /></svg>
@@ -1915,77 +2029,142 @@
       </section>
 
       <!-- 3. EXPERIENCE & SKILLS | 4. MY WORK PROCESS | 5. PERSONAL QUOTE -->
+      <!-- KEY ACHIEVEMENTS -->
+      <section id="achievements" class="section-block">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <h3 class="section-title">KEY ACHIEVEMENTS</h3>
+              <p class="section-subtitle">Highlights from my automotive and AI video career.</p>
+            </div>
+          </div>
+          <div class="ach-grid">
+            <div class="triple-col ach-card">
+              <h4 class="exp-company"><span>01 —</span>AUTOMOTIVE INDUSTRY EXPERIENCE</h4>
+              <p class="exp-desc">Professional automotive editing experience at Onroad Bodyshop.</p>
+            </div>
+            <div class="triple-col ach-card">
+              <h4 class="exp-company"><span>02 —</span>HIGH-PROFILE AUTOMOTIVE CONTENT</h4>
+              <p class="exp-desc">Created and edited content featuring vehicles associated with prominent Malayalam film personalities and business figures.</p>
+            </div>
+            <div class="triple-col ach-card">
+              <h4 class="exp-company"><span>03 —</span>MILLIONS OF ORGANIC VIEWS</h4>
+              <p class="exp-desc">Automotive reels I edited at Onroad Bodyshop reached millions of organic views.</p>
+            </div>
+            <div class="triple-col ach-card">
+              <h4 class="exp-company"><span>04 —</span>INTERNATIONAL CLIENT EXPERIENCE</h4>
+              <p class="exp-desc">Delivered commercial AI video projects for a Dubai-based client.</p>
+            </div>
+            <div class="triple-col ach-card">
+              <h4 class="exp-company"><span>05 —</span>AI PRODUCTION WORKFLOW</h4>
+              <p class="exp-desc">Combined traditional editing with AI-generated visuals.</p>
+            </div>
+            <div class="triple-col ach-card">
+              <h4 class="exp-company"><span>06 —</span>PERSONAL PORTFOLIO WEBSITE</h4>
+              <p class="exp-desc">Designed and developed my own portfolio website using AI coding tools.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- HIGH-PROFILE AUTOMOTIVE CONTENT EXPERIENCE -->
+      <section id="high-profile" class="section-block">
+        <div class="container">
+          <div class="triple-col hp-card">
+            <p class="sub-heading">PROFESSIONAL AUTOMOTIVE CONTENT</p>
+            <h3 class="section-title" style="margin-bottom: 14px;">HIGH-PROFILE AUTOMOTIVE CONTENT EXPERIENCE</h3>
+            <p class="process-intro">
+              Through my work at Onroad Bodyshop, I had the opportunity to create and edit automotive content featuring vehicles associated with prominent Malayalam film personalities and leading business figures.
+            </p>
+            <div class="skills-grid">
+              <span class="skill-pill ai-pill">MAMMOOTTY</span>
+<span class="skill-pill ai-pill">ASIF ALI</span>
+<span class="skill-pill ai-pill">UNNI MUKUNDAN</span>
+<span class="skill-pill ai-pill">FAHADH FAASIL</span>
+<span class="skill-pill ai-pill">DULQUER SALMAAN</span>
+<span class="skill-pill ai-pill">M.A. YUSUFF ALI – LULU GROUP</span>
+            </div>
+            <p class="ai-note">This is professional automotive content experience gained through Onroad Bodyshop. It is not a personal endorsement or a direct partnership with any of the individuals named.</p>
+          </div>
+        </div>
+      </section>
+
       <section class="section-block">
         <div class="container">
           <div class="triple-grid">
             <!-- Column 1: EXPERIENCE & SKILLS -->
             <div class="triple-col">
-              <h3 class="section-title" style="margin-bottom: 20px;">EXPERIENCE &amp; SKILLS</h3>
+              <h3 class="section-title" style="margin-bottom: 20px;">PROFESSIONAL EXPERIENCE</h3>
 
-              <p class="sub-heading">PROFESSIONAL EXPERIENCE</p>
               <div class="exp-list">
                 <div class="exp-item">
                   <div class="exp-head">
-                    <h4 class="exp-company"><span>01 —</span>BEHIND THE BRAND</h4>
-                    <span class="exp-duration">Started at age 19</span>
+                    <h4 class="exp-company"><span>01 —</span>ONROAD BODYSHOP</h4>
+                    <span class="exp-duration">SEP 2025 – NOV 2026</span>
                   </div>
-                  <p class="exp-role">VIDEO EDITOR</p>
-                  <p class="exp-desc">
-                    Started my professional journey as a video editor at Behind The Brand, a digital marketing company. This experience helped me develop my editing skills, understand digital marketing content, and learn how to create engaging videos for different audiences and brands.
-                  </p>
+                  <p class="exp-role">AUTOMOTIVE VIDEO EDITOR &amp; AI CREATOR</p>
+                  <p class="exp-place">Kochi, Kerala, India · 1+ Year</p>
+                  <p class="exp-desc" style="margin-bottom: 4px;">A full-service, multi-brand automotive workshop handling repairs, restoration, modifications, premium detailing and paint protection film (PPF). It works on premium and luxury vehicles belonging to prominent business figures, film personalities and other high-profile customers.</p>
+                  <ul class="exp-bullets">
+                    <li>Edited premium automotive videos and promotional campaigns.</li>
+                    <li>Created cinematic car restoration and modification reels.</li>
+                    <li>Produced automotive content for Instagram and YouTube.</li>
+                    <li>Created speed-ramped edits and cinematic transitions.</li>
+                    <li>Designed motion graphics and visual effects using Adobe After Effects.</li>
+                    <li>Created automotive sound design using engine and exhaust sounds.</li>
+                    <li>Used AI tools for conceptual automotive visuals and creative transitions.</li>
+                    <li>Worked with marketing and production teams.</li>
+                  </ul>
                 </div>
 
                 <div class="exp-item">
                   <div class="exp-head">
-                    <h4 class="exp-company"><span>02 —</span>ONROAD BODYSHOP</h4>
-                    <span class="exp-duration">Approx. 1 Year</span>
+                    <h4 class="exp-company"><span>02 —</span>FREELANCE AI VIDEO EDITOR</h4>
+                    <span class="exp-duration">ONGOING</span>
                   </div>
-                  <p class="exp-role">AUTOMOTIVE VIDEO EDITOR &amp; AI CREATOR</p>
-                  <p class="exp-desc">
-                    Joined Onroad Bodyshop, known as India's largest automotive bodyshop, to pursue my passion for automotive content creation. Worked on automotive video production, promotional content, creative editing, and AI-powered visual projects, contributing to content that achieved millions of views and strengthened my automotive storytelling and brand communication.
-                  </p>
+                  <p class="exp-role">CLIENT: DUBAI-BASED APPAREL &amp; CAP BRAND</p>
+                  <p class="exp-place">Remote · UAE client</p>
+                  <ul class="exp-bullets">
+                    <li>Create AI-powered commercial advertisements.</li>
+                    <li>Generate cinematic video sequences using Kling AI and Minimax.</li>
+                    <li>Create AI visual effects.</li>
+                    <li>Handle storyboarding, editing, color grading and final delivery.</li>
+                    <li>Adapt creative content to the UAE market.</li>
+                  </ul>
                 </div>
 
                 <div class="exp-item">
                   <div class="exp-head">
                     <h4 class="exp-company"><span>03 —</span>FREELANCE VIDEO EDITOR</h4>
-                    <span class="exp-duration">4+ Years</span>
+                    <span class="exp-duration">2022 – PRESENT · 4+ YEARS</span>
                   </div>
-                  <p class="exp-role">FREELANCE VIDEO EDITOR &amp; CREATIVE COLLABORATOR</p>
-                  <p class="exp-desc">
-                    Worked independently with multiple companies, brands, and businesses across different industries—creating promotional videos, social media content, advertisements, and creative visuals, including collaborating with an international Dubai-based cap company to transform brand ideas into engaging content.
-                  </p>
+                  <p class="exp-role">VIDEO EDITOR &amp; CREATIVE COLLABORATOR</p>
+                  <p class="exp-place">Independent · International clients</p>
+                  <ul class="exp-bullets">
+                    <li>Commercial advertisements.</li>
+                    <li>Automotive video editing.</li>
+                    <li>Social media campaigns.</li>
+                    <li>Brand promotional videos.</li>
+                    <li>Fashion and retail content.</li>
+                    <li>International client projects.</li>
+                  </ul>
+                </div>
+
+                <div class="exp-item">
+                  <div class="exp-head">
+                    <h4 class="exp-company"><span>04 —</span>BEHIND THE BRAND</h4>
+                    <span class="exp-duration">JUN 2025 – SEP 2025</span>
+                  </div>
+                  <p class="exp-role">GRAPHIC DESIGNER / CREATIVE PRODUCTION</p>
+                  <p class="exp-place">Kerala, India</p>
+                  <ul class="exp-bullets">
+                    <li>Graphic design.</li>
+                    <li>Branded commercial editing.</li>
+                    <li>Promotional social media content.</li>
+                    <li>Digital marketing creative projects.</li>
+                  </ul>
                 </div>
               </div>
-
-              <p class="sub-heading">TECHNICAL SKILLS</p>
-              <div class="skills-grid">
-                <span class="skill-pill">ADOBE PREMIERE PRO</span>
-                <span class="skill-pill">ADOBE AFTER EFFECTS</span>
-                <span class="skill-pill">DAVINCI RESOLVE</span>
-                <span class="skill-pill">CAPCUT</span>
-                <span class="skill-pill">AI VIDEO EDITING</span>
-                <span class="skill-pill">AI VIDEO GENERATION</span>
-                <span class="skill-pill">AUTOMOTIVE VIDEO EDITING</span>
-                <span class="skill-pill">CINEMATIC EDITING</span>
-                <span class="skill-pill">SOCIAL MEDIA CONTENT</span>
-                <span class="skill-pill">COMMERCIAL VIDEO PRODUCTION</span>
-                <span class="skill-pill">VISUAL STORYTELLING</span>
-                <span class="skill-pill">CREATIVE DIRECTION</span>
-                <span class="skill-pill">AI TOOLS</span>
-              </div>
-
-              <p class="sub-heading">AI TECHNOLOGIES</p>
-              <div class="skills-grid" style="margin-bottom: 12px;">
-                <span class="skill-pill ai-pill">HIGGSFIELD</span>
-                <span class="skill-pill ai-pill">KLING AI</span>
-                <span class="skill-pill ai-pill">MINIMAX</span>
-                <span class="skill-pill ai-pill">GOOGLE GEMINI</span>
-                <span class="skill-pill ai-pill">OTHER AI VIDEO GENERATION TOOLS</span>
-              </div>
-              <p class="ai-note">
-                Continuously exploring new AI tools and technologies to improve video production workflows and create visuals that would otherwise be difficult to produce.
-              </p>
             </div>
 
             <!-- Column 2: MY WORK PROCESS -->
@@ -2085,6 +2264,65 @@
         </div>
       </section>
 
+      <!-- TECHNICAL SKILLS -->
+      <section id="skills" class="section-block">
+        <div class="container">
+          <div class="triple-col skills-card">
+            <h3 class="section-title" style="margin-bottom: 24px;">TECHNICAL SKILLS</h3>
+            <div class="skills-board">
+              <div>
+                <p class="sub-heading">VIDEO EDITING</p>
+                <div class="skills-grid">
+                  <span class="skill-pill">ADOBE PREMIERE PRO</span>
+<span class="skill-pill">ADOBE AFTER EFFECTS</span>
+<span class="skill-pill">DAVINCI RESOLVE</span>
+<span class="skill-pill">CAPCUT PRO</span>
+                </div>
+              </div>
+              <div>
+                <p class="sub-heading">AUTOMOTIVE VIDEO EDITING</p>
+                <div class="skills-grid">
+                  <span class="skill-pill">LUXURY CAR VIDEO EDITING</span>
+<span class="skill-pill">SUPERCAR CINEMATIC EDITING</span>
+<span class="skill-pill">AUTOMOTIVE COMMERCIALS</span>
+<span class="skill-pill">CAR RESTORATION VIDEOS</span>
+<span class="skill-pill">CAR MODIFICATION VIDEOS</span>
+<span class="skill-pill">PREMIUM VEHICLE SHOWCASES</span>
+<span class="skill-pill">CINEMATIC TRANSITIONS</span>
+<span class="skill-pill">SPEED RAMPING</span>
+<span class="skill-pill">AUTOMOTIVE SOUND DESIGN</span>
+<span class="skill-pill">PROFESSIONAL COLOR GRADING</span>
+                </div>
+              </div>
+              <div>
+                <p class="sub-heading">AI TECHNOLOGIES</p>
+                <div class="skills-grid">
+                  <span class="skill-pill ai-pill">KLING AI</span>
+<span class="skill-pill ai-pill">HIGGSFIELD</span>
+<span class="skill-pill ai-pill">MINIMAX</span>
+<span class="skill-pill ai-pill">GOOGLE GEMINI</span>
+<span class="skill-pill ai-pill">AI VIDEO GENERATION</span>
+<span class="skill-pill ai-pill">AI VISUAL EFFECTS</span>
+<span class="skill-pill ai-pill">PROMPT ENGINEERING</span>
+<span class="skill-pill ai-pill">AI-ASSISTED POST-PRODUCTION</span>
+                </div>
+              </div>
+              <div>
+                <p class="sub-heading">CREATIVE SKILLS</p>
+                <div class="skills-grid">
+                  <span class="skill-pill">STORYBOARDING</span>
+<span class="skill-pill">BRAND STORYTELLING</span>
+<span class="skill-pill">MOTION GRAPHICS</span>
+<span class="skill-pill">VISUAL EFFECTS</span>
+<span class="skill-pill">SOCIAL MEDIA CONTENT</span>
+<span class="skill-pill">COMMERCIAL ADVERTISEMENTS</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       <!-- 6. CONTACT SECTION -->
       <footer id="contact" class="footer-block">
         <div class="container">
@@ -2095,12 +2333,16 @@
                   LET'S CREATE<br />SOMETHING GREAT. <span class="spark">✦</span>
                 </h3>
                 <p class="footer-desc">
-                  I'm always open to exciting projects, creative collaborations, and opportunities to work with automotive brands, businesses, and content creators.
+                  I'm actively looking for opportunities with luxury automotive brands, exotic car dealerships and supercar showrooms in Dubai, and I'm open to freelance projects and creative collaborations.
                 </p>
                 <p class="footer-desc">
                   Whether you need cinematic automotive videos, engaging promotional content, or AI-powered video production, let's bring your ideas to life.
                 </p>
                 <p class="footer-final-cta">HAVE A PROJECT IN MIND? LET'S MAKE IT HAPPEN.</p>
+                <div class="cta-row">
+                  <a class="view-all-btn" href="tel:+971509277258"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" /></svg><span>CALL ME — UAE</span></a>
+                  <a class="view-all-btn" href="https://wa.me/971509277258" target="_blank" rel="noopener noreferrer"><span>WHATSAPP ME — UAE</span><svg width="18" height="10" viewBox="0 0 18 10" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M1 5h15M12 1l4 4-4 4" /></svg></a>
+                </div>
               </div>
               <a class="freelance-btn" href="mailto:libinshan313@gmail.com">
                 <span class="freelance-circle">
@@ -2115,46 +2357,48 @@
             <div class="footer-card">
               <div class="contact-list">
                 <a class="contact-item" href="mailto:libinshan313@gmail.com">
-                  <span class="contact-icon">
-                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                      <rect x="2" y="4" width="20" height="16" rx="2" />
-                      <path d="m22 7-10 6L2 7" />
-                    </svg>
-                  </span>
+                  <span class="contact-icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="4" width="20" height="16" rx="2" /><path d="m22 7-10 6L2 7" /></svg></span>
                   <span>
                     <span class="contact-label">EMAIL</span>
                     libinshan313@gmail.com
                   </span>
                 </a>
 
-                <a class="contact-item" href="tel:+918714270725">
-                  <span class="contact-icon">
-                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                      <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
-                    </svg>
-                  </span>
+                <a class="contact-item" href="tel:+971509277258">
+                  <span class="contact-icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" /></svg></span>
                   <span>
-                    <span class="contact-label">PHONE / WHATSAPP</span>
+                    <span class="contact-label">UAE PHONE / WHATSAPP · PRIMARY</span>
+                    +971 50 927 7258
+                  </span>
+                </a>
+
+                <a class="contact-item" href="tel:+918714270725">
+                  <span class="contact-icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" /></svg></span>
+                  <span>
+                    <span class="contact-label">INDIA PHONE · SECONDARY</span>
                     +91 8714270725
                   </span>
                 </a>
 
                 <div class="contact-item">
-                  <span class="contact-icon">
-                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                      <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
-                      <circle cx="12" cy="10" r="3" />
-                    </svg>
-                  </span>
+                  <span class="contact-icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" /><circle cx="12" cy="10" r="3" /></svg></span>
                   <span>
                     <span class="contact-label">LOCATION</span>
-                    Dubai, UAE
+                    Dubai, United Arab Emirates
                   </span>
                 </div>
+
+                <a class="contact-item" href="https://libin163032.github.io/libin-portfolio/" target="_blank" rel="noopener noreferrer">
+                  <span class="contact-icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10" /><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" /></svg></span>
+                  <span>
+                    <span class="contact-label">PORTFOLIO</span>
+                    libin163032.github.io/libin-portfolio
+                  </span>
+                </a>
               </div>
 
               <div class="social-row">
-                <a class="social-link" href="https://wa.me/918714270725" target="_blank" rel="noopener noreferrer">WHATSAPP</a>
+                <a class="social-link" href="https://wa.me/971509277258" target="_blank" rel="noopener noreferrer">WHATSAPP</a>
                 <a class="social-link" href="https://www.instagram.com/liiiibin/" target="_blank" rel="noopener noreferrer">INSTAGRAM</a>
                 <a class="social-link" href="https://www.linkedin.com/in/libin-shan-27183236a/" target="_blank" rel="noopener noreferrer">LINKEDIN</a>
               </div>
@@ -2239,6 +2483,7 @@
     </symbol>
   </svg>
 
+<script>window.__CARS=["images/bg-car-1.webp","images/bg-car-2.webp","images/bg-car-3.webp","images/bg-car-4.webp","images/bg-car-5.webp"];window.__CAR_AR=[1.9022, 3.1111, 2.7888, 3.8462, 2.8];</script>
   <!-- Pop-up viewer for any box on the page -->
   <div class="modal-backdrop" id="box-modal" role="dialog" aria-modal="true" aria-label="Details">
     <div class="modal-card box-modal-card" id="box-modal-card">
@@ -2267,214 +2512,169 @@
 
   <script>
     (() => {
-      /* ---------------- 4K WEBGL2 SCROLL ANIMATION ---------------- */
-      const FRAME_COUNT = 121;
-      const START_FRAME_INDEX = 0; // Start from first frame (ezgif-frame-001.jpg)
-      const END_FRAME_INDEX = FRAME_COUNT - 1;
-      const TARGET_4K_WIDTH = 3840;
-      const TARGET_4K_HEIGHT = 2160;
-      const MAX_CANVAS_DIM = 4096;
-      const DAMPING = 10;
-      const EPSILON = 0.00002;
+      /* ---------------- RED FLY-THROUGH SCROLL BACKGROUND ---------------- */
+      const bgCanvas = document.getElementById('bg-canvas');
+      const bgGl = bgCanvas.getContext('webgl2', { alpha: false, antialias: false, depth: false, stencil: false, powerPreference: 'high-performance' });
+      const bgReduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      let bgScale = window.innerWidth < 700 ? 0.5 : 0.7;
+      let bgTarget = 0, bgCurrent = 0, bgTime = 0, bgSlow = 0, bgLast = performance.now();
+      let bgMX = 0, bgMY = 0, bgTX = 0, bgTY = 0;
+      let bgU = null;
 
-      const canvas = document.getElementById('bg-canvas');
-      const gl = canvas.getContext('webgl2', {
-        alpha: false,
-        antialias: false,
-        depth: false,
-        stencil: false,
-        powerPreference: 'high-performance',
-        preserveDrawingBuffer: false
-      });
-      const ctx2d = gl ? null : canvas.getContext('2d', { alpha: false });
+      const BG_VS = `#version 300 es
+        void main() {
+          vec2 p = vec2((gl_VertexID == 1) ? 3.0 : -1.0, (gl_VertexID == 2) ? 3.0 : -1.0);
+          gl_Position = vec4(p, 0.0, 1.0);
+        }`;
 
-      const frames = new Array(FRAME_COUNT);
-      const loaded = new Array(FRAME_COUNT).fill(false);
+      const BG_FS = `#version 300 es
+        precision highp float;
+        uniform vec2 uRes;
+        uniform float uP;
+        uniform float uT;
+        uniform vec2 uM;
+        out vec4 fragColor;
 
-      let targetProgress = 0;
-      let currentProgress = 0;
-      let lastDrawnFrame = -1;
-      let lastDrawnProgress = -1;
-      let lastUploadedFrame = -1;
-      let needsRedraw = true;
-      let lastTime = performance.now();
+        float hash(float n) { return fract(sin(n * 127.1) * 43758.5453); }
+        float box(vec3 p, vec3 b) {
+          vec3 q = abs(p) - b;
+          return length(max(q, 0.0)) + min(max(q.x, max(q.y, q.z)), 0.0);
+        }
+        float grow(float z) { return mix(0.04, 1.0, smoothstep(30.0, 170.0, z)); }
 
-      let glProgram = null;
-      let glTexture = null;
-      let uViewSizeLoc = null;
-      let uTexSizeLoc = null;
+        float towers(vec3 p) {
+          float best = 1e9;
+          float g = grow(p.z);
+          float side = step(0.0, p.x);
+          for (int r = 0; r < 2; r++) {
+            float fr = float(r);
+            float off = 7.0 + fr * 9.0;
+            float per = 9.0 + fr * 4.0;
+            float c = floor(p.z / per);
+            float h = (2.0 + 17.0 * hash(c * 3.1 + side * 17.0 + fr * 5.0)) * g;
+            vec3 q = vec3(abs(p.x) - off, p.y - h, mod(p.z, per) - per * 0.5);
+            best = min(best, box(q, vec3(1.3 + hash(c + fr) * 0.9, h, 1.3)));
+          }
+          return best;
+        }
 
-      function frameUrl(index) {
-        const num = String(index + 1).padStart(3, '0');
-        return `frames/ezgif-frame-${num}.jpg`;
+        float arch(vec3 p) {
+          vec3 q = vec3(p.x, p.y - 9.0, mod(p.z, 36.0) - 18.0);
+          return box(q, vec3(8.0, 0.2, 0.2));
+        }
+
+        void main() {
+          vec2 uv = (gl_FragCoord.xy - 0.5 * uRes) / uRes.y;
+          float P = uP;
+          float z0 = P * 520.0 + uT * 1.5;
+          float ease = smoothstep(0.0, 0.3, P);
+          vec3 ro = vec3(sin(z0 * 0.012) * 1.2 + uM.x * 0.8, mix(4.2, 1.7, ease), z0);
+          vec3 rd = normalize(vec3(uv, 1.5));
+          float pit = mix(-0.13, -0.015, ease) + uM.y * 0.05;
+          float yaw = sin(z0 * 0.012 + 1.0) * 0.05 + uM.x * 0.08;
+          float cp = cos(pit), sp = sin(pit), cy = cos(yaw), sy = sin(yaw);
+          rd.yz = mat2(cp, -sp, sp, cp) * rd.yz;
+          rd.xz = mat2(cy, -sy, sy, cy) * rd.xz;
+
+          float maxT = 260.0;
+          float t = 0.0;
+          vec3 glowc = vec3(0.0);
+          bool hit = false;
+          for (int i = 0; i < 64; i++) {
+            vec3 p = ro + rd * t;
+            float da = arch(p);
+            float d = min(towers(p), da);
+            vec3 gcol = mix(vec3(1.0, 0.22, 0.4), vec3(0.3, 0.85, 1.0), step(0.5, mod(floor(p.z / 36.0), 2.0)));
+            glowc += gcol * exp(-2.5 * da) * 0.018 * clamp(d, 0.05, 1.5);
+            if (d < 0.012 * t + 0.005) { hit = true; break; }
+            t += d * 0.85;
+            if (t > maxT) break;
+          }
+
+          float tg = rd.y < -0.0005 ? -ro.y / rd.y : 1e9;
+          float sunK = 1.0 - 0.55 * smoothstep(0.3, 0.8, P);
+          vec2 sd = (rd.xy - vec2(0.0, 0.085)) * vec2(1.0, 1.3);
+          float sr = length(sd);
+          vec3 sky = mix(vec3(0.03, 0.008, 0.09), vec3(0.05, 0.004, 0.012), smoothstep(0.45, 0.0, rd.y)) + vec3(0.85, 0.09, 0.05) * exp(-7.0 * abs(rd.y - 0.01)) * 0.6;
+          sky += vec3(1.0, 0.72, 0.32) * smoothstep(0.085, 0.025, sr) * 1.5 * sunK;
+          sky += vec3(1.0, 0.22, 0.12) * exp(-5.0 * sr) * 0.9 * sunK;
+
+          vec3 col;
+          float tt;
+          if (hit && t < tg) {
+            tt = t;
+            vec3 p = ro + rd * t;
+            vec2 e = vec2(0.02, 0.0);
+            vec3 n = normalize(vec3(
+              towers(p + e.xyy) - towers(p - e.xyy),
+              towers(p + e.yxy) - towers(p - e.yxy),
+              towers(p + e.yyx) - towers(p - e.yyx)));
+            float diff = max(dot(n, normalize(vec3(-0.2, 0.5, 1.0))), 0.0) * 0.7 + 0.12;
+            float rim = pow(1.0 - max(dot(n, -rd), 0.0), 3.0);
+            col = vec3(0.35, 0.03, 0.045) * diff + vec3(1.0, 0.12, 0.1) * rim * 0.55;
+            float wy = floor(p.y * 1.3);
+            float wz = floor((p.z + p.x) * 1.7);
+            float win = step(0.82, fract(p.y * 1.3)) * step(0.5, fract((p.z + p.x) * 1.7)) * step(0.6, hash(wy + wz * 7.0));
+            col += mix(vec3(1.0, 0.55, 0.2), vec3(0.25, 0.8, 1.0), step(0.78, hash(wy * 3.1 + wz))) * win * (1.0 - abs(n.y)) * 0.9;
+          } else if (tg < 1e8) {
+            tt = tg;
+            vec3 gp = ro + rd * tg;
+            col = vec3(0.09, 0.012, 0.02);
+            float lane = step(abs(gp.x), 0.13) * step(mod(gp.z, 5.0), 2.5);
+            float edge = smoothstep(0.12, 0.0, abs(abs(gp.x) - 4.6));
+            float tick = step(4.9, abs(gp.x)) * step(abs(gp.x), 5.7) * step(mod(gp.z, 1.0), 0.08);
+            col += vec3(1.0, 0.92, 0.85) * lane * 0.9 + mix(vec3(0.25, 0.8, 1.0), vec3(1.0, 0.16, 0.25), step(0.0, gp.x)) * edge * 1.4 + vec3(1.0, 0.25, 0.15) * tick * 0.75;
+            col += vec3(0.5, 0.04, 0.04) * exp(-abs(gp.x) * 0.15) * 0.25;
+            col += vec3(1.0, 0.3, 0.15) * exp(-abs(gp.x) * 0.6) * 0.3 * sunK * exp(-tg * 0.02);
+          } else {
+            tt = maxT;
+            col = sky;
+          }
+          float fog = 1.0 - exp(-tt * 0.016);
+          col = mix(col, sky * 0.9 + vec3(0.15, 0.02, 0.08), fog * 0.85);
+          col += glowc * 1.15;
+
+          col *= 1.0 - 0.55 * dot(uv, uv);
+          col += (hash(dot(gl_FragCoord.xy, vec2(12.9, 78.2)) + uT) - 0.5) * 0.035;
+          col = 1.0 - exp(-col * 1.35);
+          fragColor = vec4(pow(col, vec3(0.92)), 1.0);
+        }`;
+
+      function bgCompile(type, src) {
+        const sh = bgGl.createShader(type);
+        bgGl.shaderSource(sh, src);
+        bgGl.compileShader(sh);
+        if (!bgGl.getShaderParameter(sh, bgGl.COMPILE_STATUS)) {
+          console.error(bgGl.getShaderInfoLog(sh));
+          return null;
+        }
+        return sh;
       }
 
-      function initWebGL() {
-        if (!gl) return false;
-
-        const vsSource = `#version 300 es
-          out vec2 vUv;
-          void main() {
-            vec2 pos = vec2(
-              (gl_VertexID == 1) ? 3.0 : -1.0,
-              (gl_VertexID == 2) ? 3.0 : -1.0
-            );
-            vUv = vec2((pos.x + 1.0) * 0.5, 1.0 - (pos.y + 1.0) * 0.5);
-            gl_Position = vec4(pos, 0.0, 1.0);
-          }
-        `;
-
-        const fsSource = `#version 300 es
-          precision highp float;
-
-          in vec2 vUv;
-          uniform sampler2D uTex;
-          uniform vec2 uViewSize;
-          uniform vec2 uTexSize;
-          out vec4 fragColor;
-
-          // Mitchell-Netravali (B=1/3, C=1/3) cubic filter: silky smooth 4K upscaling without ringing or JPEG blockiness
-          float mitchell1D(float x) {
-            float ax = abs(x);
-            float ax2 = ax * ax;
-            float ax3 = ax2 * ax;
-            if (ax < 1.0) {
-              return (7.0 * ax3 - 12.0 * ax2 + 5.3333333) / 6.0;
-            }
-            if (ax < 2.0) {
-              return (-2.3333333 * ax3 + 12.0 * ax2 - 20.0 * ax + 10.6666667) / 6.0;
-            }
-            return 0.0;
-          }
-
-          vec3 sampleRow(int sy, int bx, vec4 wx, int maxX) {
-            vec3 c0 = texelFetch(uTex, ivec2(clamp(bx - 1, 0, maxX), sy), 0).rgb;
-            vec3 c1 = texelFetch(uTex, ivec2(clamp(bx,     0, maxX), sy), 0).rgb;
-            vec3 c2 = texelFetch(uTex, ivec2(clamp(bx + 1, 0, maxX), sy), 0).rgb;
-            vec3 c3 = texelFetch(uTex, ivec2(clamp(bx + 2, 0, maxX), sy), 0).rgb;
-            return c0 * wx.x + c1 * wx.y + c2 * wx.z + c3 * wx.w;
-          }
-
-          vec3 sampleMitchell(vec2 uv) {
-            vec2 coord = uv * uTexSize - 0.5;
-            vec2 f = fract(coord);
-            ivec2 base = ivec2(floor(coord));
-            ivec2 maxIdx = ivec2(uTexSize) - 1;
-
-            vec4 wx = vec4(
-              mitchell1D(f.x + 1.0),
-              mitchell1D(f.x),
-              mitchell1D(1.0 - f.x),
-              mitchell1D(2.0 - f.x)
-            );
-            vec4 wy = vec4(
-              mitchell1D(f.y + 1.0),
-              mitchell1D(f.y),
-              mitchell1D(1.0 - f.y),
-              mitchell1D(2.0 - f.y)
-            );
-
-            vec3 r0 = sampleRow(clamp(base.y - 1, 0, maxIdx.y), base.x, wx, maxIdx.x);
-            vec3 r1 = sampleRow(clamp(base.y,     0, maxIdx.y), base.x, wx, maxIdx.x);
-            vec3 r2 = sampleRow(clamp(base.y + 1, 0, maxIdx.y), base.x, wx, maxIdx.x);
-            vec3 r3 = sampleRow(clamp(base.y + 2, 0, maxIdx.y), base.x, wx, maxIdx.x);
-
-            return clamp(r0 * wy.x + r1 * wy.y + r2 * wy.z + r3 * wy.w, 0.0, 1.0);
-          }
-
-          float luma(vec3 c) {
-            return dot(c, vec3(0.299, 0.587, 0.114));
-          }
-
-          void main() {
-            float viewAspect = uViewSize.x / max(uViewSize.y, 1.0);
-            float texAspect = uTexSize.x / max(uTexSize.y, 1.0);
-            vec2 coverScale = (viewAspect > texAspect)
-              ? vec2(1.0, texAspect / viewAspect)
-              : vec2(viewAspect / texAspect, 1.0);
-
-            vec2 uv = (vUv - 0.5) * coverScale + 0.5;
-            vec2 srcStep = 1.0 / max(uTexSize, vec2(1.0));
-
-            // Edge-aware deblocking: smooths 1080p JPEG compression blocks on skin/wall while keeping crisp details sharp
-            vec3 c = sampleMitchell(uv);
-            vec3 n = sampleMitchell(uv + vec2(0.0, -srcStep.y));
-            vec3 s = sampleMitchell(uv + vec2(0.0,  srcStep.y));
-            vec3 w = sampleMitchell(uv + vec2(-srcStep.x, 0.0));
-            vec3 e = sampleMitchell(uv + vec2( srcStep.x, 0.0));
-
-            float lc = luma(c);
-            float maxDiff = max(
-              max(abs(lc - luma(n)), abs(lc - luma(s))),
-              max(abs(lc - luma(w)), abs(lc - luma(e)))
-            );
-
-            float smoothFactor = 1.0 - smoothstep(0.015, 0.055, maxDiff);
-            vec3 avg = (c * 2.0 + n + s + w + e) / 6.0;
-            vec3 result = mix(c, avg, smoothFactor * 0.65);
-
-            fragColor = vec4(clamp(result, 0.0, 1.0), 1.0);
-          }
-        `;
-
-        function compile(type, src) {
-          const shader = gl.createShader(type);
-          gl.shaderSource(shader, src);
-          gl.compileShader(shader);
-          if (!gl.getShaderParameter(shader, gl.COMPILE_STATUS)) {
-            gl.deleteShader(shader);
-            return null;
-          }
-          return shader;
-        }
-
-        const vs = compile(gl.VERTEX_SHADER, vsSource);
-        const fs = compile(gl.FRAGMENT_SHADER, fsSource);
+      function bgInit() {
+        if (!bgGl) return false;
+        const vs = bgCompile(bgGl.VERTEX_SHADER, BG_VS);
+        const fs = bgCompile(bgGl.FRAGMENT_SHADER, BG_FS);
         if (!vs || !fs) return false;
-
-        glProgram = gl.createProgram();
-        gl.attachShader(glProgram, vs);
-        gl.attachShader(glProgram, fs);
-        gl.linkProgram(glProgram);
-        gl.deleteShader(vs);
-        gl.deleteShader(fs);
-
-        if (!gl.getProgramParameter(glProgram, gl.LINK_STATUS)) {
-          gl.deleteProgram(glProgram);
-          glProgram = null;
-          return false;
-        }
-
-        glTexture = gl.createTexture();
-        gl.bindTexture(gl.TEXTURE_2D, glTexture);
-        gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE);
-        gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
-        gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR);
-        gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.LINEAR);
-
-        uViewSizeLoc = gl.getUniformLocation(glProgram, 'uViewSize');
-        uTexSizeLoc = gl.getUniformLocation(glProgram, 'uTexSize');
+        const prog = bgGl.createProgram();
+        bgGl.attachShader(prog, vs);
+        bgGl.attachShader(prog, fs);
+        bgGl.linkProgram(prog);
+        if (!bgGl.getProgramParameter(prog, bgGl.LINK_STATUS)) return false;
+        bgGl.useProgram(prog);
+        bgU = {
+          res: bgGl.getUniformLocation(prog, 'uRes'),
+          p: bgGl.getUniformLocation(prog, 'uP'),
+          t: bgGl.getUniformLocation(prog, 'uT'),
+          m: bgGl.getUniformLocation(prog, 'uM')
+        };
         return true;
       }
 
-      function resizeCanvas() {
-        const vw = Math.max(1, window.innerWidth);
-        const vh = Math.max(1, window.innerHeight);
-        const dpr = window.devicePixelRatio || 1;
-        const minScaleFor4K = Math.max(TARGET_4K_WIDTH / vw, TARGET_4K_HEIGHT / vh);
-        const maxSafeScale = MAX_CANVAS_DIM / Math.max(vw, vh);
-        const scale = Math.min(Math.max(dpr, minScaleFor4K), maxSafeScale);
-
-        canvas.width = Math.max(1, Math.round(vw * scale));
-        canvas.height = Math.max(1, Math.round(vh * scale));
-
-        if (gl && glProgram) {
-          gl.viewport(0, 0, canvas.width, canvas.height);
-        } else if (ctx2d) {
-          ctx2d.imageSmoothingEnabled = true;
-          ctx2d.imageSmoothingQuality = 'high';
-        }
-        needsRedraw = true;
+      function bgResize() {
+        bgCanvas.width = Math.max(2, Math.floor(window.innerWidth * bgScale));
+        bgCanvas.height = Math.max(2, Math.floor(window.innerHeight * bgScale));
+        if (bgGl) bgGl.viewport(0, 0, bgCanvas.width, bgCanvas.height);
       }
 
       function getScrollProgress() {
@@ -2483,119 +2683,42 @@
         return Math.min(1, Math.max(0, window.scrollY / maxScroll));
       }
 
-      function findNearestLoaded(index) {
-        if (loaded[index]) return index;
-        for (let offset = 1; offset < FRAME_COUNT; offset++) {
-          if (index - offset >= 0 && loaded[index - offset]) return index - offset;
-          if (index + offset < FRAME_COUNT && loaded[index + offset]) return index + offset;
+      function bgTick(now) {
+        const dt = Math.min((now - bgLast) / 1000, 0.05);
+        bgLast = now;
+        bgCurrent += (bgTarget - bgCurrent) * (1 - Math.exp(-6 * dt));
+        bgTX += (bgMX - bgTX) * (1 - Math.exp(-3 * dt));
+        bgTY += (bgMY - bgTY) * (1 - Math.exp(-3 * dt));
+        if (!bgReduce) bgTime += dt;
+        if (dt > 0.03) {
+          bgSlow += 1;
+          if (bgSlow > 20 && bgScale > 0.35) { bgScale *= 0.85; bgSlow = 0; bgResize(); }
+        } else if (bgSlow > 0) {
+          bgSlow -= 1;
         }
-        return -1;
+        bgGl.uniform2f(bgU.res, bgCanvas.width, bgCanvas.height);
+        bgGl.uniform1f(bgU.p, bgCurrent);
+        bgGl.uniform1f(bgU.t, bgTime);
+        bgGl.uniform2f(bgU.m, bgTX, bgTY);
+        bgGl.drawArrays(bgGl.TRIANGLES, 0, 3);
+        requestAnimationFrame(bgTick);
       }
 
-      function renderFrame(index) {
-        const drawIdx = findNearestLoaded(index);
-        if (drawIdx === -1) return;
+      window.addEventListener('scroll', () => { bgTarget = getScrollProgress(); }, { passive: true });
+      window.addEventListener('resize', bgResize, { passive: true });
+      window.addEventListener('pointermove', (e) => {
+        bgMX = (e.clientX / window.innerWidth - 0.5) * 2;
+        bgMY = -(e.clientY / window.innerHeight - 0.5) * 2;
+      }, { passive: true });
 
-        const img = frames[drawIdx];
-        const iw = img.naturalWidth || img.width;
-        const ih = img.naturalHeight || img.height;
-        if (!iw || !ih) return;
-
-        if (gl && glProgram) {
-          gl.useProgram(glProgram);
-          gl.activeTexture(gl.TEXTURE0);
-          gl.bindTexture(gl.TEXTURE_2D, glTexture);
-
-          if (drawIdx !== lastUploadedFrame) {
-            gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, img);
-            lastUploadedFrame = drawIdx;
-          }
-
-          gl.uniform2f(uViewSizeLoc, canvas.width, canvas.height);
-          gl.uniform2f(uTexSizeLoc, iw, ih);
-          gl.drawArrays(gl.TRIANGLES, 0, 3);
-        } else if (ctx2d) {
-          const cw = canvas.width;
-          const ch = canvas.height;
-          const scale = Math.max(cw / iw, ch / ih);
-          const dw = iw * scale;
-          const dh = ih * scale;
-          const dx = (cw - dw) * 0.5;
-          const dy = (ch - dh) * 0.5;
-          ctx2d.drawImage(img, dx, dy, dw, dh);
-        }
+      bgResize();
+      bgTarget = getScrollProgress();
+      bgCurrent = bgTarget;
+      if (bgInit()) {
+        requestAnimationFrame(bgTick);
+      } else {
+        bgCanvas.style.background = 'radial-gradient(circle at 50% 38%, #8a0f16 0%, #2a0509 45%, #070204 100%)';
       }
-
-      function tick(now) {
-        const dt = Math.min((now - lastTime) / 1000, 0.05);
-        lastTime = now;
-
-        const diff = targetProgress - currentProgress;
-        if (Math.abs(diff) > EPSILON) {
-          const factor = 1 - Math.exp(-DAMPING * dt);
-          currentProgress += diff * factor;
-          needsRedraw = true;
-        } else if (currentProgress !== targetProgress) {
-          currentProgress = targetProgress;
-          needsRedraw = true;
-        }
-
-        const frameIndex = Math.round(
-          START_FRAME_INDEX + currentProgress * (END_FRAME_INDEX - START_FRAME_INDEX)
-        );
-        if (needsRedraw || frameIndex !== lastDrawnFrame) {
-          renderFrame(frameIndex);
-          lastDrawnFrame = frameIndex;
-          needsRedraw = false;
-        }
-
-        requestAnimationFrame(tick);
-      }
-
-      function preloadFrames() {
-        for (let i = START_FRAME_INDEX; i <= END_FRAME_INDEX; i++) {
-          const img = new Image();
-          img.decoding = 'async';
-          if (i === START_FRAME_INDEX) {
-            img.fetchPriority = 'high';
-          }
-          img.onload = () => {
-            const markReady = () => {
-              loaded[i] = true;
-              const currentIdx = Math.round(
-                START_FRAME_INDEX + currentProgress * (END_FRAME_INDEX - START_FRAME_INDEX)
-              );
-              if (i === START_FRAME_INDEX || Math.abs(currentIdx - i) <= 1) {
-                needsRedraw = true;
-              }
-            };
-            if (typeof img.decode === 'function') {
-              img.decode().then(markReady, markReady);
-            } else {
-              markReady();
-            }
-          };
-          img.src = frameUrl(i);
-          frames[i] = img;
-        }
-      }
-
-      window.addEventListener(
-        'scroll',
-        () => {
-          targetProgress = getScrollProgress();
-        },
-        { passive: true }
-      );
-
-      window.addEventListener('resize', resizeCanvas, { passive: true });
-
-      initWebGL();
-      resizeCanvas();
-      targetProgress = getScrollProgress();
-      currentProgress = targetProgress;
-      preloadFrames();
-      requestAnimationFrame(tick);
 
       /* ---------------- INTERACTIVE PROJECT MODAL ---------------- */
       const PROJECTS = [
@@ -2681,6 +2804,181 @@
       window.addEventListener('keydown', (e) => {
         if (e.key === 'Escape') closeModal();
       });
+
+      /* ---------------- HERO PHOTO FADE + EDITOR TIMELINE + CAMERA HUD ---------------- */
+      const edRoot = document.getElementById('editor-bg');
+      const edStrip = document.getElementById('ed-strip');
+      const edTc = document.getElementById('ed-tc');
+      const hudTc = document.getElementById('hud-tc');
+      const hudScene = document.getElementById('hud-scene');
+      const heroPhoto = document.getElementById('hero-photo');
+      const PX_PER_SEC = 25;
+      const ED_NAMES = ['SUPERCAR_TRACKING_SHOT.mov', 'DRONE_REVEAL_4K.mp4', 'COLOR_GRADE_LUT', 'AI_SCENE_01', 'SHOWREEL_V3', 'B-ROLL_ENGINE', 'SPEED_RAMP', 'TITLE_CARD', 'SLOW-MO_WHEELS', 'CINEMATIC_TRAILER'];
+      const SCENES = ['SCENE 01 · SUPERCAR TRACKING SHOT', 'SCENE 02 · ROLLING SHOT', 'SCENE 03 · SLOW-MO DETAILS', 'SCENE 04 · HERO CAR REVEAL'];
+      function edRng(seed) {
+        return () => {
+          seed |= 0; seed = (seed + 0x6D2B79F5) | 0;
+          let t = Math.imul(seed ^ (seed >>> 15), 1 | seed);
+          t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+          return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+        };
+      }
+      function edTime(sec) {
+        const p = (n) => String(n).padStart(2, '0');
+        return `${p(Math.floor(sec / 3600))}:${p(Math.floor(sec / 60) % 60)}:${p(Math.floor(sec) % 60)}:${p(Math.floor((sec % 1) * 24))}`;
+      }
+      function edBuild(thumbs) {
+        const rnd = edRng(7);
+        const ruler = document.getElementById('ed-ruler');
+        for (let s = 0; s < 184; s += 5) {
+          const t = document.createElement('span');
+          t.className = 'ed-tick';
+          t.style.left = s * PX_PER_SEC + 'px';
+          t.textContent = edTime(s).slice(3);
+          ruler.appendChild(t);
+        }
+        const rows = ['V3', 'V2', 'V1', 'A1', 'A2', 'A3'];
+        document.getElementById('ed-labels').innerHTML = rows.map((n) => `<div class="ed-label">${n}</div>`).join('');
+        rows.forEach((name, ri) => {
+          const row = document.createElement('div');
+          row.className = 'ed-row';
+          row.style.top = `calc(5vh + ${ri} * 6vh)`;
+          const isV = name[0] === 'V';
+          let x = rnd() * 80;
+          while (x < 4600) {
+            const w = 150 + rnd() * 260;
+            const clip = document.createElement('div');
+            clip.className = 'ed-clip ' + (isV ? 'v' : 'a');
+            clip.style.left = x + 'px';
+            clip.style.width = w + 'px';
+            if (isV && thumbs.length && rnd() < 0.7) {
+              const im = new Image();
+              im.alt = '';
+              im.src = thumbs[Math.floor(rnd() * thumbs.length)];
+              clip.appendChild(im);
+            }
+            const lab = document.createElement('span');
+            lab.textContent = ED_NAMES[Math.floor(rnd() * ED_NAMES.length)];
+            clip.appendChild(lab);
+            if (!isV) {
+              let d = '';
+              for (let k = 0; k < w; k += 4) d += `M${k} 40V${(40 - (4 + rnd() * 26)).toFixed(1)}`;
+              clip.insertAdjacentHTML('beforeend', `<svg viewBox="0 0 ${Math.round(w)} 40" preserveAspectRatio="none"><path d="${d}" stroke="rgba(255,255,255,.7)" stroke-width="1.6" fill="none"/></svg>`);
+            }
+            row.appendChild(clip);
+            x += w + 10 + rnd() * 50;
+          }
+          edStrip.appendChild(row);
+        });
+      }
+      Promise.all((window.__CARS || []).map((src) => ({ src })).map((el) => new Promise((res) => {
+        const im = new Image();
+        im.onload = () => {
+          try {
+            const c = document.createElement('canvas');
+            c.width = 240;
+            c.height = Math.round((240 * im.naturalHeight) / im.naturalWidth);
+            const cx = c.getContext('2d'); cx.fillStyle = '#3a0508'; cx.fillRect(0, 0, c.width, c.height); cx.drawImage(im, 0, 0, c.width, c.height);
+            res(c.toDataURL('image/jpeg', 0.7));
+          } catch (e) { res(null); }
+        };
+        im.onerror = () => res(null);
+        im.src = el.src;
+      }))).then((a) => edBuild(a.filter(Boolean)));
+
+      /* Cut-out cars standing on the road, projected with the same camera as the 3D road scene */
+      const f3World = document.getElementById('fly3d-world');
+      const CAR_N = window.innerWidth < 700 ? 8 : 12, CAR_GAP = 28, CAR_L = CAR_N * CAR_GAP, CAR_W0 = 600;
+      const CAR_WORLD = [7.8, 9.8, 10.2, 9.5, 9.5];
+      const roadCars = [];
+      (function carsBuild() {
+        const srcs = (window.__CARS || []).slice();
+        const ars = window.__CAR_AR || [];
+        if (!srcs.length) return;
+        for (let i = 0; i < CAR_N; i++) {
+          const k = i % srcs.length;
+          const h0 = CAR_W0 / ars[k];
+          const el = document.createElement('div');
+          el.className = 'f3-card';
+          el.style.height = h0 + 'px';
+          el.style.transformOrigin = '50% 96%';
+          el.innerHTML = `<div class="f3-glow"></div><div class="f3-shadow"></div><div class="f3-refl"><img alt="" src="${srcs[k]}"></div><img class="f3-car" alt="" src="${srcs[k]}">`;
+          f3World.appendChild(el);
+          roadCars.push({ el, car: el.querySelector('.f3-car'), h0, seed: i * 1.7, cw: CAR_WORLD[k], z: 24 + i * CAR_GAP, x: (i % 2 ? 1 : -1) * (3.0 + (i % 3) * 0.5) });
+        }
+      })();
+      function carsUpdate(photoF) {
+        const W = window.innerWidth, H = window.innerHeight, fl = 1.5 * H;
+        const P = bgCurrent, z0 = P * 520 + bgTime * 1.5;
+        const ease = edSmooth(0, 0.3, P);
+        const camX = Math.sin(z0 * 0.012) * 1.2 + bgTX * 0.8;
+        const camY = 4.2 - 2.5 * ease;
+        const pit = -0.13 + 0.115 * ease + bgTY * 0.05;
+        const yaw = Math.sin(z0 * 0.012 + 1) * 0.05 + bgTX * 0.08;
+        const cp = Math.cos(pit), sp = Math.sin(pit), cy = Math.cos(yaw), sy = Math.sin(yaw);
+        for (const c of roadCars) {
+          const dz = (((c.z - z0) % CAR_L) + CAR_L) % CAR_L;
+          const wx = c.x - camX, wy = -camY;
+          const x1 = cy * wx - sy * dz, z1 = sy * wx + cy * dz;
+          const y2 = cp * wy - sp * z1, z2 = sp * wy + cp * z1;
+          if (z2 < 4 || dz > 200) { c.el.style.opacity = 0; continue; }
+          const sc = (fl * c.cw / z2) / CAR_W0;
+          const sx = W / 2 + fl * x1 / z2, sy2 = H / 2 - fl * y2 / z2;
+          const near = Math.min(1, Math.max(0, (z2 - 6) / 10));
+          const far = Math.min(1, Math.max(0, (185 - dz) / 70));
+          c.el.style.opacity = (near * far * (c.x < 0 ? photoF : 1)).toFixed(3);
+          c.el.style.zIndex = String(1000 - Math.round(z2));
+          const bear = x1 / z2;
+          const yaw = Math.max(-22, Math.min(22, bear * 34));
+          const roll = Math.sin(z0 * 0.35 + c.seed) * 0.35;
+          c.el.style.transform = `translate3d(${(sx - CAR_W0 / 2).toFixed(1)}px, ${(sy2 - c.h0 * 0.96).toFixed(1)}px, 0) scale(${sc.toFixed(4)}) perspective(900px) rotateY(${yaw.toFixed(1)}deg) rotateZ(${roll.toFixed(2)}deg)`;
+          const blur = Math.min(2.5, Math.max(0, Math.round(((dz - 110) / 45) * 2) / 2));
+          if (blur !== c.blur) { c.blur = blur; c.car.style.setProperty('--b', blur + 'px'); }
+        }
+      }
+
+      const edSmooth = (a, b, x) => { const t = Math.min(1, Math.max(0, (x - a) / (b - a))); return t * t * (3 - 2 * t); };
+      function edTick() {
+        const vh = window.innerHeight, y = window.scrollY;
+        const f = edSmooth(0, vh * 0.75, y);
+        heroPhoto.style.opacity = (1 - f).toFixed(3);
+        heroPhoto.style.transform = `perspective(1400px) translate3d(${(-f * 22).toFixed(1)}vw, ${(-y * 0.12).toFixed(1)}px, 0) rotateY(${(f * 32).toFixed(1)}deg) scale(${(1 + f * 0.06).toFixed(3)})`;
+        heroPhoto.style.visibility = f >= 1 ? 'hidden' : 'visible';
+        const g = edSmooth(vh * 0.05, vh * 0.5, y);
+        edRoot.style.opacity = (0.42 + g * 0.33).toFixed(3);
+        edRoot.style.visibility = 'visible';
+        carsUpdate(f);
+        const off = bgCurrent * 2600 + bgTime * 14;
+        edStrip.style.transform = `translate3d(${-off}px,0,0)`;
+        const tc = edTime((off + window.innerWidth * 0.62 - 54) / PX_PER_SEC);
+        edTc.textContent = tc;
+        hudTc.textContent = tc;
+        hudScene.textContent = SCENES[Math.min(SCENES.length - 1, Math.floor(bgCurrent * SCENES.length))];
+        requestAnimationFrame(edTick);
+      }
+      requestAnimationFrame(edTick);
+
+      /* ---------------- CUBE-STYLE 3D SECTION TURN ---------------- */
+      const cubeEls = [...document.querySelectorAll('.section-block, .footer-block')];
+      const cubeReduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      function docTop(el) { let y = 0; while (el) { y += el.offsetTop; el = el.offsetParent; } return y; }
+      function cubeTick() {
+        if (!cubeReduce) {
+          const vh = window.innerHeight, vc = window.scrollY + vh / 2;
+          for (const el of cubeEls) {
+            const top = docTop(el), bot = top + el.offsetHeight;
+            let d = 0;
+            if (top > vc) d = Math.min(1, (top - vc) / vh);
+            else if (bot < vc) d = Math.max(-1, (bot - vc) / vh);
+            if (Math.abs(d) < 0.002) { if (el.style.transform) el.style.transform = ''; continue; }
+            const a = Math.abs(d);
+            el.style.transformOrigin = d > 0 ? '0% 0%' : '100% 100%';
+            el.style.transform = `perspective(1500px) translateZ(${(-a * 220).toFixed(1)}px) rotateX(${(d > 0 ? -a * 42 : a * 42).toFixed(2)}deg) rotateY(${(d > 0 ? a * 14 : -a * 10).toFixed(2)}deg)`;
+          }
+        }
+        requestAnimationFrame(cubeTick);
+      }
+      requestAnimationFrame(cubeTick);
 
       /* ---------------- CLICK-TO-POP-UP BOXES ---------------- */
       const BOX_SELECTOR = '.hero-intro, .hero-right, .triple-col:not(.quote-col), .quote-panel, .footer-card';
