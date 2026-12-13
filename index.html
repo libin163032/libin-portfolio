@@ -1659,11 +1659,60 @@
 
     /* Mobile Safari: preserve the visual design but avoid expensive full-screen 3D rendering. */
     @media (max-width: 700px), (hover: none) and (pointer: coarse) {
+      /* Lightweight mobile mode: keep the desktop 3D experience untouched. */
+      html, body {
+        min-height: 100%;
+        background: #050507 !important;
+        background-color: #050507 !important;
+      }
       #bg-canvas { display: none !important; }
       #fly3d-world { display: none !important; }
       #editor-bg { display: none !important; }
-      .hero-photo { will-change: auto; }
       .f3-card { display: none !important; }
+
+      /* Use Libin's portrait as a cinematic, dark full-screen mobile backdrop. */
+      .hero-photo {
+        position: fixed !important;
+        inset: 0 !important;
+        width: 100vw !important;
+        height: 100vh !important;
+        height: 100svh !important;
+        aspect-ratio: auto !important;
+        margin: 0 !important;
+        z-index: 0 !important;
+        opacity: 0.78;
+        overflow: hidden;
+        mix-blend-mode: normal !important;
+        transform: none !important;
+        will-change: auto !important;
+        -webkit-mask-image: none !important;
+        mask-image: none !important;
+      }
+      .hero-photo img {
+        width: 100% !important;
+        height: 100% !important;
+        object-fit: cover !important;
+        object-position: center 16% !important;
+        filter: brightness(0.66) saturate(0.82) contrast(1.08) !important;
+      }
+      .hero-photo::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        pointer-events: none;
+        background:
+          linear-gradient(180deg, rgba(5,5,7,0.48) 0%, rgba(5,5,7,0.08) 27%, rgba(5,5,7,0.48) 58%, #050507 100%),
+          linear-gradient(90deg, rgba(5,5,7,0.28), transparent 48%, rgba(5,5,7,0.28));
+      }
+      .bg-atmosphere {
+        z-index: 1 !important;
+        background: linear-gradient(180deg, rgba(5,5,7,0.20) 0%, rgba(5,5,7,0.10) 30%, rgba(5,5,7,0.78) 72%, #050507 100%) !important;
+      }
+      .page-shell {
+        position: relative;
+        z-index: 2;
+        background: transparent !important;
+      }
     }
   </style>
 </head>
